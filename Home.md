@@ -9,3 +9,8 @@ Welcome to the SPRNT wiki
 ### August 31, 2016
 1. Added the support of MacOS, tested on El Capitan. I am tied of running ancient Ubuntu 14.04 in the VM on my MacBook. Need to take care of a few quirks, but everything is working now. Still cannot run autoconf on Mac OS, perhaps it's time to look at other build tools like CMake. 
 2. Still punting on the mixing at the junctions. 
+
+### December 2, 2016
+1. Added Travis support. 
+2. Finally I will find some time to add new mixing methods for the junctions (hopefully better than the fixed ratio specified in the netlist).
+3. Justin Yu made a pull request to add a user guide. Will accept it after minor adjustments. Thanks Justin!
