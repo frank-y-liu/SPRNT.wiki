@@ -13,4 +13,4 @@ Welcome to the SPRNT wiki
 ### December 2, 2016
 1. Added Travis support. 
 2. Finally I will find some time to add new mixing methods for the junctions (hopefully better than the fixed ratio specified in the netlist).
-3. Justin Yu made a pull request to add a user guide. Will accept it after minor adjustments. Thanks Justin!
+3. Justin Yu made a pull request to add a user guide. It's located in doc/ folder. Thanks Justin!
